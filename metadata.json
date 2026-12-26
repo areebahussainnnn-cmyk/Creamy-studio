@@ -1,0 +1,6 @@
+{
+  "name": "Creamy Studio",
+  "description": "A Little Scoop of Happiness! Artisanal ice cream e-commerce and business management platform built for Netlify and Supabase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
